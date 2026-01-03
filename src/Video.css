@@ -1,0 +1,18 @@
+.video-box { position: relative; }
+
+/* Overlay temel hali (gizli) */
+.video-box .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0,0,0,.45);
+  opacity: 0;
+  transition: opacity .35s ease;
+  z-index: 2;             /* Videonun üstünde olsun */
+  pointer-events: none;   /* Gizliyken tıklamayı engellemesin */
+}
+
+/* Hover olduğunda görünür */
+.video-box:hover .overlay {
+  opacity: 1 !important;  /* Olası çakışmaları ezer */
+  pointer-events: auto;   /* Görününce buton tıklanabilsin */
+}
